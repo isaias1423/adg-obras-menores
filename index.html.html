@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ADG OBRAS MENORES</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --color-primario: #1e3d59;
+      --color-secundario: #f5f5f5;
+      --color-acento: #ff6e40;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: var(--color-secundario);
+      color: #333;
+    }
+
+    header {
+      background-color: var(--color-primario);
+      color: #add7b9;
+      padding: 40px 20px;
+      text-align: center;
+    }
+
+    .logo-titulo {
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  gap: 20px;
+  flex-wrap: wrap;
+  text-align: center;
+}
+    
+
+    .encabezado {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  padding: 20px;
+}
+
+.logo {
+  width: 100px;
+  height: auto;
+}
+
+.titulo-centro {
+  flex: 1;
+  text-align: center;
+}
+
+    section {
+      padding: 60px 20px;
+      max-width: 900px;
+      margin: auto;
+      text-align: center;
+    }
+
+    h2 {
+      color: var(--color-primario);
+      margin-bottom: 20px;
+    }
+
+    .swiper-slide-inner {
+      display: flex;
+      justify-content: center;
+      margin: 30px 0;
+    }
+
+    .swiper-slide-contents {
+      background-color: white;
+      border-radius: 10px;
+      padding: 30px;
+      max-width: 600px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      animation: fadeInUp 0.8s ease-out;
+    }
+
+    .elementor-slide-heading {
+      font-size: 24px;
+      font-weight: 600;
+      color: var(--color-primario);
+      margin-bottom: 10px;
+    }
+
+    .elementor-slide-description {
+      font-size: 16px;
+      color: #555;
+      margin-bottom: 20px;
+    }
+
+    .elementor-button {
+      background-color: var(--color-acento);
+      color: white;
+      padding: 10px 20px;
+      border-radius: 6px;
+      text-decoration: none;
+      font-weight: bold;
+      display: inline-block;
+    }
+
+    .elementor-button:hover {
+      background-color: #e85c2f;
+    }
+
+    .galeria {
+      display: flex;
+      overflow-x: auto;
+      scroll-snap-type: x mandatory;
+      gap: 15px;
+      padding: 20px;
+      justify-content: flex-start;
+    }
+
+    .galeria img {
+      flex: 0 0 auto;
+      width: 200px;
+      height: auto;
+      border-radius: 8px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+      scroll-snap-align: start;
+    }
+
+    form input, form textarea {
+      width: 80%;
+      padding: 10px;
+      margin-bottom: 10px;
+      border-radius: 5px;
+      border: 1px solid #ccc;
+    }
+
+    form button {
+      background-color: var(--color-acento);
+      color: white;
+      border: none;
+      padding: 10px 16px;
+      border-radius: 6px;
+      cursor: pointer;
+      font-weight: bold;
+    }
+
+    form button:hover {
+      background-color: #e85c2f;
+    }
+
+    .contacto-btn {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      background-color: var(--color-acento);
+      color: white;
+      border: none;
+      padding: 14px 20px;
+      border-radius: 50px;
+      font-size: 16px;
+      cursor: pointer;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.3);
+      font-weight: bold;
+      z-index: 1000;
+    }
+
+    .contacto-btn:hover {
+      background-color: #e85c2f;
+    }
+
+    .redes-sociales {
+      position: fixed;
+      bottom: 90px;
+      right: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      z-index: 1000;
+    }
+
+    .redes-sociales img {
+      width: 32px;
+      height: 32px;
+      cursor: pointer;
+      transition: transform 0.2s ease;
+    }
+
+    .redes-sociales img:hover {
+      transform: scale(1.1);
+    }
+
+    footer {
+      background-color: var(--color-primario);
+      color: white;
+      text-align: center;
+      padding: 20px;
+    }
+
+    footer a {
+      color: #ecf0f1;
+      text-decoration: none;
+      margin: 0 10px;
+    }
+
+    @keyframes fadeInUp {
+      from {
+        opacity: 0;
+        transform: translateY(20px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="logo-titulo">
+      <img src="LOGO.jpeg" alt="Logo ADG INGENIERIA" class="logo" />
+      <div>
+        <h1>ADG OBRAS MENORES</h1>
+        <p>Calidad y confianza en cada obra</p>
+      </div>
+    </div>
+  </header>
+
+  <section>
+    <h2>SOLUCIONES EN MANTENCIONES Y CONSTRUCCION.</h2>
+    <p>18 años de experiencia en obras menores, mantencion. Nuestro compromiso es mejorar tus proyectos con asesoria y una buena ejecucion de trabajo.</p>
+  </section>
+
+  <section>
+    <h2>Servicios</h2>
+
+    <div class="swiper-slide-inner">
+      <div class="swiper-slide-contents animated fadeInUp">
+        <div class="elementor-slide-heading">trabajos Realizados</div>
+        <div class="elementor-slide-description">“A QUE NOS DEDICAMOS”</div>
+        <a href="https://www.instagram.com/adgobrasmenores" class="elementor-button elementor-slide-button elementor-size-sm">Saber más</a>
+      </div>
+    </div>
+
+  </section>
+
+  <section>
+    <h2>Proyectos Realizados</h2>
+    <div class="galeria">
+      <img src="foto arturo/WhatsApp Image 2025-10-14 at 10.02.41 PM.jpeg" alt="Proyecto 1" />
+      <img src="foto arturo/WhatsApp Image 2025-10-14 at 10.02.42 PM.jpeg" alt="Proyecto 2" />
+      <img src="foto arturo/WhatsApp Image 2025-10-14 at 10.04.19 PM (1).jpeg" alt="Proyecto 3" />
+      <img src="foto arturo/WhatsApp Image 2025-10-14 at 10.04.19 PM (2).jpeg" alt="Proyecto 4" />
+      <img src="foto arturo/WhatsApp Image 2025-10-14 at 10.04.19 PM.jpeg" alt="Proyecto 4" />
+      <img src="foto arturo/WhatsApp Image 2025-10-14 at 10.04.21 PM.jpeg" alt="Proyecto 4" />
+                  
+    </div>
+  </section>
+
+  <section>
+  <form action="https://formspree.io/f/xwprjvod" method="POST">
+  <input type="text" name="nombre" placeholder="Tu nombre" required><br>
+  <input type="email" name="email" placeholder="Tu correo" required><br>
+  <textarea name="mensaje" placeholder="Tu mensaje" rows="4" required></textarea><br>
+  <button type="submit">Enviar</button>
+</form>
+  </section>
+
+  <div class="redes-sociales">
+    <a href="https://www.instagram.com/adgobrasmenores" target="_blank">
+      <img src="iconos/icons8-instagram-50.png" alt="Instagram" />
+    </a>
+    <a href="https://wa.me/56912345678" target="_blank">
+      <img src="iconos/icons8-whatsapp-50.png" alt="WhatsApp" />
+    </a>
+    <a href="https://www.facebook.com/TU_USUARIO" target="_blank">
+      <img src="iconos/icons8-facebook-nuevo-50.png" alt="Facebook" />
+    </a>
+  </div>
+
+  <a href="https://docs.google.com/forms/d/e/1FAIpQLScEjr7a8JEYQ7NzwmFbfOGtemZVFHxEVgREjr1dmIxyKipLlg/viewform?usp=header" target="_blank" class="contacto-btn">
+  Cotiza tu proyecto
+</a>
+
+
+  <footer>
+    <p>&copy; 2025 adgingenieria | adgingenieria@gmail.com | Santiago, Chile</p>
+    <p><a href="#">Política de calidad</a> | <a href="#">Canal de denuncias</a></p>
+  </footer>
+
+</body>
